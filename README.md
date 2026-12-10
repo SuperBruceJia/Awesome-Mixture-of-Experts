@@ -130,6 +130,11 @@ Neural Computation, [[Paper](https://ieeexplore.ieee.org/abstract/document/67970
 1991
 
 ## Sparse Gating Mechanism
+**_Routing Predictability_ - How Predictable Is Expert Routing in MoE Models?**\
+_Daize Dong, Ximeng Sun, Shwai He, Huanwei Di, Ang Li, Hongyi Wang, Jiang Liu_\
+arXiv, [[Paper](https://arxiv.org/abs/2612.13265)]\
+8 Dec 2026
+
 **Uni-MoE: Scaling Unified Multimodal LLMs with Mixture of Experts**\
 _Yunxin Li, Shenyuan Jiang, Baotian Hu, Longyue Wang, Wanqi Zhong, Wenhan Luo, Lin Ma, Min Zhang_\
 arXiv, [[Paper](https://arxiv.org/abs/2405.11273)]\
